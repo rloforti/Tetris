@@ -1,0 +1,44 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: #0f1226;
+  color: #e9eef9;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+}
+.wrapper {
+  display: grid;
+  grid-template-columns: 280px 260px;
+  gap: 24px;
+  align-items: start;
+}
+#board {
+  background: #10142f;
+  border: 2px solid #2e3566;
+  box-shadow: 0 0 24px rgba(0,0,0,0.35);
+}
+.hud h1 { margin: 0 0 8px; }
+.stats div { margin: 6px 0; }
+.controls ul { margin: 6px 0 16px; padding-left: 18px; }
+#restart {
+  margin-top: 12px;
+  padding: 8px 12px;
+  background: #2e3566;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+#restart:hover { background: #3c458a; }
+.next-hold {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 10px;
+}
+#next, #hold {
+  background: #0d1026;
+  border: 1px solid #2e3566;
+}
